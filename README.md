@@ -1,4 +1,5 @@
 # Machine learning and numerical methods in C++, CUDA, and Rust
+![work in progress](https://raw.githubusercontent.com/minorllama/ml-notebooks/refs/heads/main/assets/wip.svg)
 
 A collection of independent examples covering GPU programming, neural networks, optimization, linear algebra, and partial differential equations. Some CUDA exercises are inspired by the [Oxford CUDA course](https://people.maths.ox.ac.uk/gilesm/cuda/). Each directory has its own build and dependencies; this is not a single workspace with one top-level build.
 
